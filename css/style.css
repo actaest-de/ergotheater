@@ -7721,5 +7721,5 @@ body section h2, body section h3, body section h4, body section h5 {text-align:c
 body section .btn-danger, body section .btn-success, body section .btn-info, body section .btn-top {background-color:#7754B3;border-color:#7754B3;color:white;}
 body section .btn-danger:hover, body section .btn-success:hover, body section .btn-info:hover, body section .btn-top:hover {background-color:#4B327D;border-color:#4B327D;color:white;}
 .cover-2 .navbar-nav .nav-link {border-bottom-color:#7754B3;}
-body section .divider {background-color:#7754B3;}
-#contact .divider {background-color:#E8DFF5;}
+body section .divider {background-color:#dfe1e5;}
+#contact .divider {background-color:#dfe1e5;}
