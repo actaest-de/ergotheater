@@ -7725,5 +7725,5 @@ body section .divider {background-color:#dfe1e5;}
 #contact .divider {background-color:#dfe1e5;}
 
 /* Unified Acta Est navigation interaction */
-.cover-2 .navbar.navbar-custom .navbar-nav .nav-link{border-bottom:2px solid #4B327D!important;color:#01354A!important;transition:border-bottom-color 150ms ease!important}
-.cover-2 .navbar.navbar-custom .navbar-nav .nav-link:hover,.cover-2 .navbar.navbar-custom .navbar-nav .nav-link:focus-visible{border-bottom:2px solid #01354A!important;color:#01354A!important}
+.cover-2 .navbar.navbar-custom .navbar-nav .nav-link{border-bottom:2px solid transparent!important;color:#01354A!important;background-image:linear-gradient(#4B327D,#4B327D)!important;background-repeat:no-repeat!important;background-position:center bottom!important;background-origin:border-box!important;background-size:100% 1px!important;transition:background-size 150ms ease!important}
+.cover-2 .navbar.navbar-custom .navbar-nav .nav-link:hover,.cover-2 .navbar.navbar-custom .navbar-nav .nav-link:focus-visible{border-bottom:2px solid transparent!important;color:#01354A!important;background-size:100% 2px!important}
